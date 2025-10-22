@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart - FASHAURA</title>
+  <link rel="icon" href="./images/website-icon.png" style="width: 100%;">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="headers">
+      <!-- <h1 class="martName"><span style="font-size:clamp(1.5rem, 3vw, 2rem); font-weight: 500; color: rgb(125, 248, 255);font-family: 'Playfair Display', serif;">STYLE</span>KART</h1> -->
+      <a href="./index.html"><img src="./images/website-logo.png" alt="logo-name" class="logo-name-img"></a>
+      <div class="searchItems">
+        <input type="text" placeholder="Shirt, pant..." class="searchBar">
+        <button class="searchBtn">Search</button>
+      </div>
+      <ul class="middleNavs">
+        <li><a href="index.html" class="nav-home">Home</a></li>
+        <li><a href="products.html" class="nav-product">Products</a></li>
+        <li><a href="wishlist.html" class="nav-wishlist">Wishlist</a></li>
+        <li><a href="contact.html" class="nav-contact">Contact</a></li>
+      </ul>
+
+      <button class="SearchIcon">
+        <i class="fa-solid fa-magnifying-glass fa-xl"></i>
+      </button>
+
+      <section class="rightNavs">
+        <a href="./cart.html" class="nav-cart">Cart</a>
+        <a href="./login.html" class="nav-login">Login</a>
+        <button class="mobileBtn">
+          <i class="fa-solid fa-bars fa-2xl"></i>
+        </button>
+      </section>
+
+    </div>
+  </header>
+
+  <!-- CART CONTENT -->
+  <section class="cart-container">
+    <div class="cart-header">
+      <h1>Your Shopping Cart</h1>
+      <p>Review your items and proceed to checkout</p>
+    </div>
+
+    <div class="cart-content">
+      <div class="cart-items">
+        <div class="cart-item">
+          <img src="./images/product1.png" alt="Men Brown Shirt" class="cart-item-img">
+          <div class="cart-item-details">
+            <div class="cart-item-name">Men Brown Shirt</div>
+            <div class="cart-item-price">₹ 450.00</div>
+            <div class="cart-item-meta">
+              <div>Color: Brown</div>
+              <div>Size: M</div>
+            </div>
+            <div class="cart-item-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn">-</button>
+                <input type="text" class="quantity-input" value="1">
+                <button class="quantity-btn">+</button>
+              </div>
+              <button class="remove-item">
+                <i class="fa-solid fa-trash"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-item">
+          <img src="./images/product7.png" alt="Brown Midi Dress" class="cart-item-img">
+          <div class="cart-item-details">
+            <div class="cart-item-name">Brown Midi Dress</div>
+            <div class="cart-item-price">₹ 650.00</div>
+            <div class="cart-item-meta">
+              <div>Color: Brown</div>
+              <div>Size: S</div>
+            </div>
+            <div class="cart-item-actions">
+              <div class="quantity-control">
+                <button class="quantity-btn">-</button>
+                <input type="text" class="quantity-input" value="1">
+                <button class="quantity-btn">+</button>
+              </div>
+              <button class="remove-item">
+                <i class="fa-solid fa-trash"></i> Remove
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-summary">
+        <h2 class="summary-title">Order Summary</h2>
+
+        <div class="summary-line">
+          <span>Subtotal (2 items)</span>
+          <span>₹ 1,100.00</span>
+        </div>
+
+        <div class="summary-line">
+          <span>Shipping</span>
+          <span>₹ 99.00</span>
+        </div>
+
+        <div class="summary-line">
+          <span>Tax</span>
+          <span>₹ 137.50</span>
+        </div>
+
+        <div class="summary-line">
+          <span>Discount</span>
+          <span style="color: #e63946;">- ₹ 100.00</span>
+        </div>
+
+        <div class="summary-total">
+          <span>Total</span>
+          <span>₹ 1,236.50</span>
+        </div>
+
+        <button class="checkout-btn">Proceed to Checkout</button>
+
+        <a href="./products.html" class="continue-shopping">
+          <i class="fa-solid fa-arrow-left"></i> Continue Shopping
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-decoration decoration-1">✦</div>
+    <div class="footer-decoration decoration-2">✧</div>
+    <div class="my-footer">
+      <div class="abt-us">
+        <a href="./index.html"><img src="./images/website-logo.png" alt="logo-name" class="logo-name-footer"></a>
+        <p>" Style That Speaks Before You Do "</p>
+      </div>
+
+      <div class="quick-links">
+        <h3>QUICK LINKS</h3>
+        <ul class="navs-ul">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./products.html">Products</a></li>
+          <li><a href="./wishlist.html">Wishlist</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./cart.html">Cart</a></li>
+          <li><a href="./login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <div class="customer-support">
+        <h3>CUSTOMER SUPPORT</h3>
+        <ul class="faqs-ul">
+          <li><a href="">FAQs</a></li>
+          <li><a href="">Shipping & Delivery Policy</a></li>
+          <li><a href="">Returns & Refund Policy</a></li>
+          <li><a href="">Track Order</a></li>
+          <li><a href="">Payment Options</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-details">
+        <h3>GET IN TOUCH</h3>
+        <p><i class="fa-solid fa-xs fa-phone"></i> Contact: +91 9150242924</p>
+        <p><i class="fa-solid fa-xs fa-envelope"></i> E-Mail: stylekart.store@gmail.com</p>
+        <p><i class="fa-solid fa-xs fa-location-dot"></i> Address: Stylekart Store, Fake Street, Fake City, FK-69</p>
+        <div class="social-icons">
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-facebook"></i></a>
+          <a href=""><i class="fa-brands fa-twitter"></i></a>
+          <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="payment-cards">
+        <img src="./images/master-card.png" alt="master-card">
+        <img src="./images/visa-card.png" alt="visa-card">
+        <img src="./images/paypal-card.png" alt="paypal-card">
+        <img src="./images/rupay-card.png" alt="rupay-card">
+      </div>
+    </div>
+    <div class="copyrights">
+      <p>&copy; 2025 StyleKart. All rights reserved. Luxury Fashion House</p>
+    </div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+
+</html>

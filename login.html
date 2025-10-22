@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FASHAURA </title>
+  <link rel="icon" href="./images/website-icon.png" style="width: 100%;">
+  <link rel="stylesheet" href="./Style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css"
+    integrity="sha512-xWIcG98IArXxegzS8Vo9iYMKuPgbXOG8O1mlHrj4MmNFxsBDltGxHJGg4JK80MVEmLRpdbWtphhm+S6Wx9o73g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet">
+
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'; connect-src 'self' ws: wss:">
+
+  <style>
+    body{
+      margin: auto;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="headers">
+     
+      <a href="./index.html"><img src="./images/website-logo.png" alt="logo-name" class="logo-name-img"></a>
+      <div class="searchItems">
+        <input type="text" placeholder="Shirt, pant..." class="searchBar">
+        <button class="searchBtn">Search</button>
+      </div>
+      <ul class="middleNavs">
+        <li><a href="index.html" class="nav-home">Home</a></li>
+        <li><a href="products.html" class="nav-product">Products</a></li>
+        <li><a href="wishlist.html" class="nav-wishlist">Wishlist</a></li>
+        <li><a href="contact.html" class="nav-contact">Contact</a></li>
+      </ul>
+
+      <button class="SearchIcon">
+        <i class="fa-solid fa-magnifying-glass fa-xl"></i>
+      </button>
+
+      <section class="rightNavs">
+        <a href="./cart.html" class="nav-cart">Cart</a>
+        <a href="./login.html" class="nav-login">Login</a>
+        <button class="mobileBtn">
+          <i class="fa-solid fa-bars fa-2xl"></i>
+        </button>
+      </section>
+
+    </div>
+  </header>
+
+  <!-- LOGIN CONTAINER -->
+  <main class="login-holder">
+    <form class="login-container" id="login-container">
+      <h2>LOGIN NOW !</h1>
+        <label for="">UserName </label><br>
+        <input type="text" class="user-name" id="user-name">
+        <br>
+        <label for="">Password</label><br>
+        <input type="password" class="password-login" id="password-login"><br><br>
+        <button class="login-btn"  id="login-btn">Login</button>
+        <br>
+        <div class="lower-login">
+          <p>if you have account ?</p>
+          <p><a href="./login.html">Login</a></p>
+          <p>or</p>
+          <p><a href="./login.html">Sign up</a></p>
+        </div>
+      </form>
+
+    <!-- FAQ SESSION -->
+    <div class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq">
+        <button>How can I reset my password?</button>
+        <p>You can reset your password by clicking the "Forgot Password" link on the login page and following the
+          instructions sent to your email.</p>
+      </div>
+
+      <div class="faq">
+        <button>Do I need an account to shop?</button>
+        <p>No, you can browse our collection as a guest. However, creating an account allows faster checkout and order
+          tracking.</p>
+      </div>
+
+      <div class="faq">
+        <button>Can I track my order?</button>
+        <p>Yes! Once logged in, you can go to "My Orders" to check your order status and tracking details.</p>
+      </div>
+
+      <div class="faq">
+        <button>What payment methods do you accept?</button>
+        <p>We accept all major credit cards, debit cards, PayPal, and UPI. More payment options are coming soon!</p>
+      </div>
+    </div>
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-decoration decoration-1">✦</div>
+    <div class="footer-decoration decoration-2">✧</div>
+    <div class="my-footer">
+      <div class="abt-us">
+        <a href="./index.html"><img src="./images/website-logo.png" alt="logo-name" class="logo-name-footer"></a>
+        <p>" Style That Speaks Before You Do "</p>
+      </div>
+
+      <div class="quick-links">
+        <h3>QUICK LINKS</h3>
+        <ul class="navs-ul">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./products.html">Products</a></li>
+          <li><a href="./wishlist.html">Wishlist</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./cart.html">Cart</a></li>
+          <li><a href="./login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <div class="customer-support">
+        <h3>CUSTOMER SUPPORT</h3>
+        <ul class="faqs-ul">
+          <li><a href="">FAQs</a></li>
+          <li><a href="">Shipping & Delivery Policy</a></li>
+          <li><a href="">Returns & Refund Policy</a></li>
+          <li><a href="">Track Order</a></li>
+          <li><a href="">Payment Options</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-details">
+        <h3>GET IN TOUCH</h3>
+        <p><i class="fa-solid fa-xs fa-phone"></i> Contact: +91 9150242924</p>
+        <p><i class="fa-solid fa-xs fa-envelope"></i> E-Mail: stylekart.store@gmail.com</p>
+        <p><i class="fa-solid fa-xs fa-location-dot"></i> Address: Stylekart Store, Fake Street, Fake City, FK-69</p>
+        <div class="social-icons">
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-facebook"></i></a>
+          <a href=""><i class="fa-brands fa-twitter"></i></a>
+          <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="payment-cards">
+        <img src="./images/master-card.png" alt="master-card">
+        <img src="./images/visa-card.png" alt="visa-card">
+        <img src="./images/paypal-card.png" alt="paypal-card">
+        <img src="./images/rupay-card.png" alt="rupay-card">
+
+      </div>
+    </div>
+    <div class="copyrights">
+      <p>&copy; 2025 StyleKart. All rights reserved. Luxury Fashion House</p>
+    </div>
+  </footer>
+  <script src="./main.js"></script>
+</body>
+
+</html>

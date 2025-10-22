@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FASHAURA</title>
+  <link rel="icon" href="./images/website-icon.png" style="width: 100%;">
+  <link rel="stylesheet" href="./Style.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.css"
+    integrity="sha512-xWIcG98IArXxegzS8Vo9iYMKuPgbXOG8O1mlHrj4MmNFxsBDltGxHJGg4JK80MVEmLRpdbWtphhm+S6Wx9o73g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap"
+    rel="stylesheet">
+
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'; connect-src 'self' ws: wss:">
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="headers">
+      <a href="./index.html"><img src="./images/website-logo.png" alt="logo-name" class="logo-name-img"></a>
+      <div class="searchItems">
+        <input type="text" placeholder="Shirt, pant..." class="searchBar">
+        <button class="searchBtn">Search</button>
+      </div>
+      <ul class="middleNavs">
+        <li><a href="index.html" class="nav-home">Home</a></li>
+        <li><a href="products.html" class="nav-product">Products</a></li>
+        <li><a href="wishlist.html" class="nav-wishlist">Wishlist</a></li>
+        <li><a href="contact.html" class="nav-contact">Contact</a></li>
+      </ul>
+
+      <button class="SearchIcon">
+        <i class="fa-solid fa-magnifying-glass fa-xl"></i>
+      </button>
+
+      <section class="rightNavs">
+        <a href="./cart.html" class="nav-cart">Cart</a>
+        <a href="./login.html" class="nav-login">Login</a>
+        <button class="mobileBtn">
+          <i class="fa-solid fa-bars fa-2xl"></i>
+        </button>
+      </section>
+
+    </div>
+  </header>
+
+  <!-- HERO IMAGE SESSION -->
+  <div class="myHero">
+    <picture>
+      <source media="(max-width: 375px)" srcset="./images/heroimage1_phn.jpg">
+      <source media="(max-width: 425px)" srcset="./images/heroimage1_phn.jpg">
+      <img src="./images/heroimage1.jpg" alt="" class="heroimg">
+    </picture>
+
+    <p class="herotxt">FASHION CHANGES ALWAYS</p>
+    <p class="btntoptxt">Pick Your Own Style Now !!</p>
+    <a href="./products.html"><button class="onherobtn">Shop Now</button></a>
+  </div>
+
+  <!-- SLIDER BANNER SECTION -->
+  <div class="slider-container">
+    <section class="hot-sale">
+
+      <h2>HOT SALE !</h2>
+      <p>HURRY UP ! Grab Your Offers Soon</p>
+    </section>
+    <div class="offerbanner">
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer1.jpg" alt="mens casual">
+        </picture>
+        <section class="slidesec">
+          <h2>Mens casual</h2>
+          <p>upto 69% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer2.jpg" alt="Crop-top">
+        </picture>
+        <section class="slidesec">
+          <h2>The Crop-Top</h2>
+          <p>upto 88% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer3.jpg" alt="Hoodies">
+        </picture>
+        <section class="slidesec">
+          <h2>Hoodies</h2>
+          <p>upto 50% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer4.jpg" alt="Accessories">
+        </picture>
+        <section class="slidesec">
+          <h2>Accessories</h2>
+          <p>upto 45% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer5.jpg" alt=" Shoe">
+        </picture>
+        <section class="slidesec">
+          <h2>Sneakers</h2>
+          <p>upto 69% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+      <!-- for duplicate images -->
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer1.jpg" alt="mens casual">
+        </picture>
+        <section class="slidesec">
+          <h2>Mens casual</h2>
+          <p>upto 69% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer2.jpg" alt="Crop-top">
+        </picture>
+        <section class="slidesec">
+          <h2>The Crop-Top</h2>
+          <p>upto 88% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer3.jpg" alt="Hoodies">
+        </picture>
+        <section class="slidesec">
+          <h2>Hoodies</h2>
+          <p>upto 50% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer4.jpg" alt="Accessories">
+        </picture>
+        <section class="slidesec">
+          <h2>Accessories</h2>
+          <p>upto 45% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <div class="slideshow">
+        <picture>
+          <img src="./images/offer5.jpg" alt=" Shoe">
+        </picture>
+        <section class="slidesec">
+          <h2>Sneakers</h2>
+          <p>upto 69% off</p>
+        </section>
+        <a href="./products.html" class="onslide-btn"><button>Shop now</button></a>
+      </div>
+
+      <!-- duplicate ends -->
+
+    </div>
+  </div>
+
+  <!-- PRODUCT CATEGORY-->
+  <div class="product-category">
+    <section class="category-section">
+      <h2>CATEGORY</h2>
+    </section>
+    <section class="category-containers">
+
+      <div class="category-container">
+        <picture>
+          <source media="(max-width:440px)" srcset="./images/category-men.png">
+          <img src="./images/category-men1.png" alt="men-session" data-href="./products.html">
+          <h1>Men</h1>
+        </picture>
+      </div>
+
+      <div class="category-container">
+        <picture>
+          <img src="./images/category-women.png.jpg" alt="women-session" data-href="./products.html">
+        </picture>
+        <h1>Women</h1>
+      </div>
+
+      <div class="category-container">
+        <picture>
+          <source media="(max-width:320px)" srcset="./images/category-accessories-lowend1.png">
+          <source media="(max-width:375px)" srcset="./images/category-accessories-lowend.png">
+          <img src="./images/category-accessories.png" alt="accessories-session"  id="accessories-img" data-href="./products.html">
+        </picture>
+        <h1>Accessories</h1>
+      </div>
+
+      <div class="category-container">
+        <picture>
+          <img src="./images/category-shoe.png" alt="shoe-session" data-href="./products.html">
+          <h1>Shoe</h1>
+        </picture>
+      </div>
+
+    </section>
+  </div>
+
+  <!-- RATED ELEMENTS -->
+  <div class="rated-elements">
+    <h1>BEST OFFERS !</h1>
+
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product1.png" alt="Product 1">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Men Brown Shirt</h3>
+        <p class="product-price">₹ 450.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 2 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product2.png" alt="Product 2">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Short-Sleeve Polo Shirt</h3>
+        <p class="product-price">₹ 500.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 3 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product3.png" alt="Product 3">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3> Printed Cat T-Shirt</h3>
+        <p class="product-price">₹ 450.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 4 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product4.png" alt="Product 4">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Men's Floral Shirt</h3>
+        <p class="product-price">₹ 400.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 5 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product5.png" alt="Product 5">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Black Spider Hoodie</h3>
+        <p class="product-price">₹ 600.00</p>
+      </div>
+
+    </div>
+
+
+    <!-- second column -->
+
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product6.png" alt="Product 6">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Brown Crop Shirt</h3>
+        <p class="product-price">₹ 500.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 2 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product7.png" alt="Product 7">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Brown Midi Dress</h3>
+        <p class="product-price">₹ 650.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 3 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product8.png" alt="Product 8">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Light Blue Peasant Top</h3>
+        <p class="product-price">₹ 600.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 4 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product9.png" alt="Product 9">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Beige Hoodie</h3>
+        <p class="product-price">₹ 500.00</p>
+      </div>
+
+    </div>
+
+    <!-- product 5 -->
+    <div class="rated-box">
+      <div class="rated-image">
+        <img src="images/product10.png" alt="Product 10">
+        <a href="#"><button>BUY NOW</button></a>
+      </div>
+
+      <div class="product-star">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+
+
+      <div class="product-detail">
+        <h3>Pink Midi Dress</h3>
+        <p class="product-price">₹ 800.00</p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- CUSTOMER COUNT -->
+  <div class="stylekart-container">
+    <div class="stylekart-title">STYLEKART - TIME TO GET DRESS</div>
+
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-target="10000">0</div>
+        <div class="stat-label">Happy Customers</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">Branches</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-number" data-target="1000">0</div>
+        <div class="stat-label">Partner</div>
+      </div>
+
+      <div class="stat-item">
+        <div class="stat-number" data-target="100">0</div>
+        <div class="stat-label">Awards</div>
+      </div>
+    </div>
+
+    <div class="since">SINCE - 1969</div>
+  </div>
+
+  <!-- RESPONSIBILITIES -->
+  <div class="our-response">
+    <div class="our-resp">
+      <div class="resp1">
+        <i class="fa-solid fa-money-bill-wave"></i>
+        <h3>MONEY BACK GUARANTEE</h3>
+        <p>30-day hassle-free returns on all orders</p>
+      </div>
+      <div class="resp2">
+        <i class="fa-solid fa-truck"></i>
+        <h3>FREE DELIVERY</h3>
+        <p>Fast shipping with no hidden fees</p>
+      </div>
+      <div class="resp3">
+        <i class="fa-solid fa-headset"></i>
+        <h3>24/7 SUPPORT</h3>
+        <p>Dedicated customer care anytime</p>
+      </div>
+      <div class="resp4">
+        <i class="fa-solid fa-lock"></i>
+        <h3>SECURE PAYMENT</h3>
+        <p>Encrypted transactions for your safety</p>
+      </div>
+    </div>
+  </div>
+  <!-- FOOTER SESSION -->
+  <footer>
+    <div class="footer-decoration decoration-1">✦</div>
+    <div class="footer-decoration decoration-2">✧</div>
+    <div class="my-footer">
+      <div class="abt-us">
+        <a href="./index.html"><img src="./images/website-logo.png" alt="logo-name" class="logo-name-footer"></a>
+        <p>" Style That Speaks Before You Do "</p>
+      </div>
+
+      <div class="quick-links">
+        <h3>QUICK LINKS</h3>
+        <ul class="navs-ul">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./products.html">Products</a></li>
+          <li><a href="./wishlist.html">Wishlist</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+          <li><a href="./cart.html">Cart</a></li>
+          <li><a href="./login.html">Login</a></li>
+        </ul>
+      </div>
+
+      <div class="customer-support">
+        <h3>CUSTOMER SUPPORT</h3>
+        <ul class="faqs-ul">
+          <li><a href="">FAQs</a></li>
+          <li><a href="">Shipping & Delivery Policy</a></li>
+          <li><a href="">Returns & Refund Policy</a></li>
+          <li><a href="">Track Order</a></li>
+          <li><a href="">Payment Options</a></li>
+        </ul>
+      </div>
+
+      <div class="contact-details">
+        <h3>GET IN TOUCH</h3>
+        <p><i class="fa-solid fa-xs fa-phone"></i> Contact: +91 9150242924</p>
+        <p><i class="fa-solid fa-xs fa-envelope"></i> E-Mail: stylekart.store@gmail.com</p>
+        <p><i class="fa-solid fa-xs fa-location-dot"></i> Address: Stylekart Store, Fake Street, Fake City, FK-69</p>
+        <div class="social-icons">
+          <a href=""><i class="fa-brands fa-instagram"></i></a>
+          <a href=""><i class="fa-brands fa-facebook"></i></a>
+          <a href=""><i class="fa-brands fa-twitter"></i></a>
+          <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="payment-cards">
+        <img src="./images/master-card.png" alt="master-card">
+        <img src="./images/visa-card.png" alt="visa-card">
+        <img src="./images/paypal-card.png" alt="paypal-card">
+        <img src="./images/rupay-card.png" alt="rupay-card">
+
+      </div>
+    </div>
+    <div class="copyrights">
+      <p>&copy; 2025 StyleKart. All rights reserved. Luxury Fashion House</p>
+    </div>
+  </footer>
+  <script src="./main.js"></script>
+</body>
+
+</html>
